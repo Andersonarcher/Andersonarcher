@@ -1,4 +1,4 @@
-![Banner](banner.png)
+<img src="banner.png" width="100%" />
 
 # 🏹 Anderson Rocha | Andersonarcher
 
@@ -53,7 +53,5 @@ Linux | Shell Script | Git & GitHub | Infrastructure | Information Security
 <div>
   <a href="https://instagram.com/eu_andersonrocha" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
   <a href = "mailto:andersonrocha1963@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/anderson-rocha-7808502b1" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-</div>
   <a href="https://www.linkedin.com/in/anderson-rocha-7808502b1" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
 </div>
